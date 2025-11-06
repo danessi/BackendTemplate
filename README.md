@@ -29,7 +29,7 @@ Este proyecto proporciona una API RESTful construida con **Laravel**, lista para
    Este comando construirá y levantará los contenedores en segundo plano:
 
    ```bash
-   docker compose up --build -d
+   docker compose up --build -d 
    ```
 
 5. **Accede al contenedor del backend (Laravel):**
